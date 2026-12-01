@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import IntroLoader from "./components/IntroLoader";
 import About from "./components/About";
+import Skill2Career from "./components/Skill2Career";
 import Skills from "./components/Skills";
 import Experience from "./components/Experience";
 import Projects from "./components/Projects";
@@ -57,6 +58,7 @@ function App() {
         </section>
 
         <About />
+        <Skill2Career />
         <Skills />
         <Experience />
         <Projects />

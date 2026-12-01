@@ -1,7 +1,9 @@
 
 import ScrollReveal from "./ScrollReveal";
+import useTimelineProgress from "../hooks/useTimelineProgress";
 
 export default function Education() {
+  const timelineRef = useTimelineProgress();
   return (
     <section className="education-section" id="education">
       <ScrollReveal>
@@ -10,7 +12,7 @@ export default function Education() {
           {/* HEADER */}
           <div className="education-header section-header">
             <p className="education-label section-label">
-              06 — EDUCATION
+              07 — EDUCATION
             </p>
 
           </div>
@@ -25,7 +27,7 @@ export default function Education() {
           </div>
 
           {/* EDUCATION */}
-          <div className="education-main">
+          <div className="education-main editorial-timeline" ref={timelineRef}>
             <div className="education-number">
               01
             </div>

@@ -34,15 +34,15 @@ export default function About() {
             <div className="about-description">
 
               <p className="about-large-text">
-                I'm <strong>Logarakshika A</strong>, a Computer Science and Business Systems student with an interest in business analysis and data.
+                I'm <strong>Logarakshika A</strong>, a Computer Science and Business Systems student interested in business analysis, data and technology-driven solutions.
               </p>
 
               <p>
-                I work across Python, SQL, web development, and applied machine learning.
+                I work across Python, SQL, web development and applied machine learning, with a focus on understanding problems and building practical solutions.
               </p>
 
               <p>
-                I start with the problem, consider the people affected, and keep the outcome grounded in what will work.
+                I'm also the Co-Founder &amp; Chief Technology Officer of Skill2Career, where I lead technology and website development. I personally designed and developed the Skill2Career website, shaping its digital experience from the ground up.
               </p>
 
             </div>
@@ -99,15 +99,27 @@ export default function About() {
                 <span>03</span>
 
                 <div>
-                  <small>LOCATION</small>
+                  <small>LEADERSHIP</small>
 
                   <h3>
-                    Chennai
+                    Co-Founder &amp; CTO
                   </h3>
 
                   <p>
-                    India
+                    Skill2Career
                   </p>
+                </div>
+              </div>
+
+              <div
+                className="about-fact scroll-card"
+                style={{ transitionDelay: "400ms" }}
+              >
+                <span>04</span>
+                <div>
+                  <small>LOCATION</small>
+                  <h3>Chennai</h3>
+                  <p>India</p>
                 </div>
               </div>
 

@@ -1,7 +1,9 @@
 
 import ScrollReveal from "./ScrollReveal";
+import useTimelineProgress from "../hooks/useTimelineProgress";
 
 export default function Experience() {
+  const timelineRef = useTimelineProgress();
   const internships = [
     {
       number: "01",
@@ -42,7 +44,7 @@ export default function Experience() {
       <ScrollReveal>
         <div className="experience-container">
           <div className="experience-header section-header">
-            <p className="experience-label section-label">03 — EXPERIENCE</p>
+            <p className="experience-label section-label">04 — EXPERIENCE</p>
             <p className="experience-side section-side">
               Early work across
               <br />
@@ -58,7 +60,7 @@ export default function Experience() {
             </h2>
           </div>
 
-          <div className="experience-grid">
+          <div className="experience-grid editorial-timeline" ref={timelineRef}>
             {internships.map((internship, index) => (
               <article
                 className="experience-card scroll-card"

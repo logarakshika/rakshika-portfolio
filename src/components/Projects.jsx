@@ -246,7 +246,7 @@ export default function Projects() {
     >
       <div className="projects-container">
         <div className="projects-header section-header">
-          <p className="projects-label section-label">04 — PROJECTS</p>
+          <p className="projects-label section-label">05 — PROJECTS</p>
           <p className="projects-side section-side">
             Selected work across
             <br />
